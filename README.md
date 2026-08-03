@@ -90,7 +90,7 @@ Covid19-Analysis-ML-Classification/
 ## 🚀 Lancer le projet
 
 ```bash
-git clone https://github.com/<ton-username>/Covid19-Analysis-ML-Classification.git
+git clone https://github.com/SalmaCbh/Covid19-Analysis-ML-Classification.git
 cd Covid19-Analysis-ML-Classification
 pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn
 jupyter notebook notebooks/
