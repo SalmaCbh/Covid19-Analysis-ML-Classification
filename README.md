@@ -98,7 +98,7 @@ jupyter notebook notebooks/
 
 ## 👤 Auteur
 
-**Salma Chebihi** — Étudiante Ingénieur Big Data & Machine Learning (EFREI Paris)
+**Salma Chebihi** 
 
 ---
 *Projet réalisé dans le cadre du module Framework de Machine Learning : Scikit-learn — Master 1 ESIS, 2025-2026*
