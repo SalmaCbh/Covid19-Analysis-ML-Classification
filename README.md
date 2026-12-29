@@ -76,8 +76,7 @@ Avec une distribution déséquilibrée (95 % / 5 %), le modèle prédit systéma
 Covid19-Analysis-ML-Classification/
 ├── README.md
 ├── notebooks/
-│   ├── part1_covid19_analysis.ipynb
-│   └── part2_classification.ipynb
+│   └── Projet_Covid_ML.ipynb
 ├── data/
 │   └── Corona_Data_Set.csv
 └── images/
