@@ -31,6 +31,7 @@ Analyser l'évolution des cas confirmés de Covid-19 dans le monde du 22 janvier
 ## 📌 Partie 2 — Classification automatique
 
 ### Partie 2.1 — Gestion du déséquilibre de classes
+> Cette partie utilise des données générées avec `make_classification` (Scikit-learn), et non les données Covid.
 
 #### Problème
 Avec une distribution déséquilibrée (95 % / 5 %), le modèle prédit systématiquement la classe majoritaire → accuracy élevée mais **recall quasi nul** sur la classe rare.
@@ -55,7 +56,7 @@ Avec une distribution déséquilibrée (95 % / 5 %), le modèle prédit systéma
 | Modèle | Accuracy | Precision | Recall | F1-Score |
 |--------|----------|-----------|--------|----------|
 | Logistic Regression | 83.0 % | 86.7 % | 82.0 % | 0.843 |
-| Decision Tree | 83.5 % | 85.5 % | 84.7 % | 0.851 |
+| Decision Tree | 84.0 % | 86.9 % | 83.8 % | 0.853 |
 | **Random Forest** | **88.0 %** | **91.4 %** | **86.5 %** | **0.889** |
 | SVM | 83.0 % | 89.7 % | 78.4 % | 0.837 |
 
